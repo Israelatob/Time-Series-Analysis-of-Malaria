@@ -300,14 +300,14 @@ agreement_table <- data.frame(
 )
 
 agreement_table$Variable <- c(
-  "Rainfall",
-  "Population Age",
-  "Population Density",
-  "Physicians per 1000 People",
-  "GDP per Capita",
-  "Temperature",
-  "Elevation",
-  "Latitude"
+  "Median Rainfall",
+  "Median Population Age",
+  "Median Population Density",
+  "Median Physicians per 1000 People",
+  "Median GDP per Capita",
+  "Median Temperature",
+  "Mean Elevation",
+  "Mean Latitude"
 )
 
 agreement_table <- agreement_table %>%

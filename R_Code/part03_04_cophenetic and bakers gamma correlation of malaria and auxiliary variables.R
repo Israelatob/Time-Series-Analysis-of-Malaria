@@ -210,16 +210,16 @@ for (i in 1:(n - 1)) {
 # ==============================================================================
 
 pretty_names <- c(
-  INC  = "Average Malaria Incidence Rate",
-  MOR  = "Average Malaria Death Rate",
+  INC  = "Malaria Incidence Rate (CCD; Average-Linkage HC)",
+  MOR  = "Malaria Death Rate (CCD; Average-Linkage HC)",
   RAIN = "Median Annual Rainfall",
   AGE  = "Median Population Age",
-  DEN  = "Population Density",
-  PHY  = "Physicians per 1000 People",
-  GDP  = "GDP per Capita",
-  TEMP = "Median Annual Temperature",
+  DEN  = "Median Population Density",
+  PHY  = "Median Physicians per 1000 People",
+  GDP  = "Median GDP per Capita",
+  TEMP = "Median Annual Surface Temperature",
   ELEV = "Mean Elevation",
-  LAT  = "Average Latitude"
+  LAT  = "Mean Latitude"
 )
 
 plot_cophenetic_mat <- cophenetic_mat
